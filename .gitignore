@@ -1,0 +1,14 @@
+# Dataset (besar, jangan di-push)
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment dan cache
+.env
+.ipynb_checkpoints/
+.DS_Store
