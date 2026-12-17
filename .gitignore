@@ -1,6 +1,6 @@
-# Dataset (besar, jangan di-push)
-data/*
-!data/README.md
+# Dataset mentah (besar dan tidak dibutuhkan saat menjalankan app)
+Dataset/
+Models/misclassified_images.csv
 
 # Python
 __pycache__/
