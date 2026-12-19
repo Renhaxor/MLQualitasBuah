@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dataset mentah (besar dan tidak dibutuhkan saat menjalankan app)
 Dataset/
 Models/misclassified_images.csv
@@ -11,4 +12,19 @@ venv/
 # Environment dan cache
 .env
 .ipynb_checkpoints/
+=======
+# Dataset (besar, jangan di-push)
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment dan cache
+.env
+.ipynb_checkpoints/
+>>>>>>> 7c001d722fd1b906313d68dfd3511b7fa39aab9b
 .DS_Store
