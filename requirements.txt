@@ -1,13 +1,13 @@
-<<<<<<< HEAD
+
 
 streamlit
 tensorflow
 Pillow
 numpy
-=======
+
 
 streamlit
 tensorflow
 Pillow
 numpy
->>>>>>> 7c001d722fd1b906313d68dfd3511b7fa39aab9b
+
